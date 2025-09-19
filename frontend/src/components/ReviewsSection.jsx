@@ -39,9 +39,9 @@ const ReviewsSection = () => {
             key={i}
             className={`w-4 h-4 ${
               i < fullStars 
-                ? 'fill-[#e7803e] text-[#e7803e]' 
+                ? 'fill-[#04da8d] text-[#04da8d]' 
                 : i === fullStars && hasHalfStar
-                ? 'fill-[#e7803e] text-[#e7803e] opacity-50'
+                ? 'fill-[#04da8d] text-[#04da8d] opacity-50'
                 : 'text-gray-300'
             }`}
           />
