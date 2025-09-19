@@ -16,9 +16,9 @@ const Header = () => {
               </div>
             </div>
             <div className="ml-2">
-              <span className="text-xl font-bold">BBF</span>
+              <span className="text-xl font-bold">FBF</span>
               <div className="text-xs leading-tight">
-                <div>Better</div>
+                <div>Fast</div>
                 <div>Business</div>
                 <div>Funding</div>
               </div>
