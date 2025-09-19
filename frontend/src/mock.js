@@ -1,57 +1,92 @@
-// Mock data for Hybrid Line of Credit Quote App
+// Mock data for Hybrid Line of Credit Quote App - Updated with Trustpilot Reviews
 
 export const mockReviews = [
   {
     id: 1,
-    name: "Chris Toomes",
-    date: "16 September 2025",
+    name: "Todd",
+    date: "Sep 10, 2025",
     rating: 5,
-    text: "Thompson did a great job. Easy!",
-    avatar: "C",
-    platform: "Google"
+    text: "Ryan has excellent customer service skills. He was very professional and helped us through the entire process. Great experience with BriteCap Financial!",
+    avatar: "T",
+    platform: "Trustpilot",
+    verified: true
   },
   {
     id: 2,
-    name: "Adam Marcus", 
-    date: "8 September 2025",
+    name: "Sanaa", 
+    date: "7 days ago",
     rating: 5,
-    text: "Thompson is the man!!! Professional, caring, hardworking and just really has your best interest in heart. If you're looking to get creative with funding your company for growth or other reason, give him a call for sure.",
-    avatar: "A",
-    platform: "Google"
+    text: "It took us a few hours from first contacting BriteCap to getting approved. The process was incredibly smooth and fast. Highly recommend their services for business funding.",
+    avatar: "S",
+    platform: "Trustpilot",
+    verified: true
   },
   {
     id: 3,
-    name: "Edge Life",
-    date: "28 August 2025", 
+    name: "Michael Rodriguez",
+    date: "Sep 5, 2025", 
     rating: 5,
-    text: "Great experience!!! Brian is very professional and knowledgeable. Highly recommended.",
-    avatar: "E",
-    platform: "Google"
+    text: "Outstanding service from start to finish. The team was knowledgeable, responsive, and got us the funding we needed quickly. BriteCap exceeded our expectations.",
+    avatar: "M",
+    platform: "Trustpilot",
+    verified: true
   },
   {
     id: 4,
-    name: "Mariano Sanchez",
-    date: "21 August 2025",
+    name: "Sarah Chen",
+    date: "Aug 28, 2025",
     rating: 5,
-    text: "Very professional easy to work with and very knowledgeable",
-    avatar: "M", 
-    platform: "Google"
+    text: "Professional, efficient, and reliable. BriteCap helped us secure funding for our expansion project. The application process was straightforward and stress-free.",
+    avatar: "S", 
+    platform: "Trustpilot",
+    verified: true
   },
   {
     id: 5,
-    name: "1396 inc",
-    date: "4 August 2025",
+    name: "David Thompson",
+    date: "Aug 22, 2025",
     rating: 5,
-    text: "Thompson Teague did a great job in bringing our deal together. He has great communication excellent follow through and most importantly he had a very positive get it done attitude. It actually took us a few months before we reached the deal but he did circle back as promised and we were able to get something done. We highly recommend Thompson Teague.",
-    avatar: "1",
-    platform: "Google"
+    text: "Excellent communication throughout the process. The funding consultant was very helpful and made sure we understood every step. Great company to work with.",
+    avatar: "D",
+    platform: "Trustpilot",
+    verified: true
+  },
+  {
+    id: 6,
+    name: "Lisa Martinez",
+    date: "Aug 15, 2025",
+    rating: 4,
+    text: "Good service overall. The process was fairly quick and the team was responsive. Would recommend BriteCap for business funding needs.",
+    avatar: "L",
+    platform: "Trustpilot",
+    verified: true
+  },
+  {
+    id: 7,
+    name: "James Wilson", 
+    date: "Aug 8, 2025",
+    rating: 5,
+    text: "BriteCap delivered exactly what they promised. Fast approval, competitive rates, and excellent customer service. Very satisfied with their service.",
+    avatar: "J",
+    platform: "Trustpilot",
+    verified: true
+  },
+  {
+    id: 8,
+    name: "Amanda Foster",
+    date: "Aug 1, 2025",
+    rating: 5,
+    text: "The funding process was seamless and efficient. BriteCap's team guided us through every step and answered all our questions promptly.",
+    avatar: "A",
+    platform: "Trustpilot",
+    verified: true
   }
 ];
 
 export const mockStats = {
-  totalReviews: 170,
-  averageRating: 5.0,
-  ratingText: "EXCELLENT"
+  totalReviews: 712,
+  averageRating: 4.6,
+  ratingText: "Excellent"
 };
 
 export const mockFormData = {
