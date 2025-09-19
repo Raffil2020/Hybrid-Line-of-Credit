@@ -24,7 +24,7 @@ const ReviewsSection = () => {
       {[...Array(5)].map((_, i) => (
         <Star
           key={i}
-          className={`w-4 h-4 ${i < rating ? 'fill-[#e67e40] text-[#e67e40]' : 'text-gray-300'}`}
+          className={`w-4 h-4 ${i < rating ? 'fill-[#e7803e] text-[#e7803e]' : 'text-gray-300'}`}
         />
       ))}
     </div>
@@ -36,10 +36,10 @@ const ReviewsSection = () => {
         <div className="flex flex-col md:flex-row items-start justify-between gap-8">
           {/* Rating Summary */}
           <div className="flex-shrink-0 text-center">
-            <h3 className="text-2xl font-bold text-[#1a4a5c] mb-2">{mockStats.ratingText}</h3>
+            <h3 className="text-2xl font-bold text-[#00334f] mb-2">{mockStats.ratingText}</h3>
             <StarRating rating={mockStats.averageRating} />
             <p className="text-sm text-gray-600 mt-2">
-              Based on <span className="font-medium underline cursor-pointer text-[#1a4a5c]">{mockStats.totalReviews} reviews</span>
+              Based on <span className="font-medium underline cursor-pointer text-[#00334f]">{mockStats.totalReviews} reviews</span>
             </p>
             <div className="flex items-center justify-center mt-2">
               <img 
@@ -54,14 +54,14 @@ const ReviewsSection = () => {
           <div className="flex-1 relative">
             <div className="flex gap-4 overflow-hidden">
               {visibleReviews.map((review) => (
-                <div key={review.id} className="flex-1 min-w-0 bg-white rounded-lg p-4 shadow-sm border-l-4 border-[#e67e40]">
+                <div key={review.id} className="flex-1 min-w-0 bg-white rounded-lg p-4 shadow-sm border-l-4 border-[#e7803e]">
                   <div className="flex items-start gap-3">
-                    <div className="flex items-center justify-center w-10 h-10 bg-[#1a4a5c] text-white rounded-full font-medium">
+                    <div className="flex items-center justify-center w-10 h-10 bg-[#00334f] text-white rounded-full font-medium">
                       {review.avatar}
                     </div>
                     <div className="flex-1 min-w-0">
                       <div className="flex items-center gap-2 mb-1">
-                        <h4 className="font-medium text-[#1a4a5c] truncate">{review.name}</h4>
+                        <h4 className="font-medium text-[#00334f] truncate">{review.name}</h4>
                         <img 
                           src="https://cdn.trustindex.io/assets/platform/Google/icon.svg" 
                           alt="Google" 
@@ -86,14 +86,14 @@ const ReviewsSection = () => {
                 <button
                   onClick={prevReviews}
                   disabled={currentReviewIndex === 0}
-                  className="p-2 rounded-full border border-[#1a4a5c] text-[#1a4a5c] hover:bg-[#1a4a5c] hover:text-white disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
+                  className="p-2 rounded-full border border-[#00334f] text-[#00334f] hover:bg-[#00334f] hover:text-white disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
                 >
                   <ChevronLeft className="w-4 h-4" />
                 </button>
                 <button
                   onClick={nextReviews}
                   disabled={currentReviewIndex + 3 >= mockReviews.length}
-                  className="p-2 rounded-full border border-[#1a4a5c] text-[#1a4a5c] hover:bg-[#1a4a5c] hover:text-white disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
+                  className="p-2 rounded-full border border-[#00334f] text-[#00334f] hover:bg-[#00334f] hover:text-white disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
                 >
                   <ChevronRight className="w-4 h-4" />
                 </button>

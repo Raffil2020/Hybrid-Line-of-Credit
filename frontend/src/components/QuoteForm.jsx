@@ -129,11 +129,11 @@ const QuoteForm = ({ onQuoteGenerated }) => {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-4xl font-bold text-[#1a4a5c] text-center mb-8">QUICK QUOTE</h1>
+        <h1 className="text-4xl font-bold text-[#00334f] text-center mb-8">QUICK QUOTE</h1>
         
         <div className="mb-6">
-          <h2 className="text-xl text-[#1a4a5c] font-medium mb-2">Hi {formData.name || '[Your Name]'} -</h2>
-          <p className="text-[#1a4a5c] text-sm">Please provide the following info to see your Hybrid Line of Credit estimate.</p>
+          <h2 className="text-xl text-[#00334f] font-medium mb-2">Hi {formData.name || '[Your Name]'} -</h2>
+          <p className="text-[#00334f] text-sm">Please provide the following info to see your Hybrid Line of Credit estimate.</p>
         </div>
         
         <form onSubmit={handleSubmit} className="space-y-4">
@@ -143,7 +143,7 @@ const QuoteForm = ({ onQuoteGenerated }) => {
             placeholder="Please enter your name"
             value={formData.name}
             onChange={handleChange}
-            className="w-full border-gray-300 focus:border-[#e67e40] focus:ring-[#e67e40]"
+            className="w-full border-gray-300 focus:border-[#e7803e] focus:ring-[#e7803e]"
           />
 
           <Input
@@ -152,7 +152,7 @@ const QuoteForm = ({ onQuoteGenerated }) => {
             placeholder="Please enter credit score (300-850)"
             value={formData.creditScore}
             onChange={handleChange}
-            className="w-full border-gray-300 focus:border-[#e67e40] focus:ring-[#e67e40]"
+            className="w-full border-gray-300 focus:border-[#e7803e] focus:ring-[#e7803e]"
             min="300"
             max="850"
           />
@@ -163,7 +163,7 @@ const QuoteForm = ({ onQuoteGenerated }) => {
             placeholder="How many years have you owned the business?"
             value={formData.yearsOwned}
             onChange={handleChange}
-            className="w-full border-gray-300 focus:border-[#e67e40] focus:ring-[#e67e40]"
+            className="w-full border-gray-300 focus:border-[#e7803e] focus:ring-[#e7803e]"
             min="0"
             max="50"
           />
@@ -174,7 +174,7 @@ const QuoteForm = ({ onQuoteGenerated }) => {
             placeholder="What is your gross annual sales? (e.g., $500,000)"
             value={formData.grossAnnualSales}
             onChange={handleChange}
-            className="w-full border-gray-300 focus:border-[#e67e40] focus:ring-[#e67e40]"
+            className="w-full border-gray-300 focus:border-[#e7803e] focus:ring-[#e7803e]"
           />
           
           <Input
@@ -183,13 +183,13 @@ const QuoteForm = ({ onQuoteGenerated }) => {
             placeholder="What is your ending bank balance? (e.g., $50,000)"
             value={formData.endingBankBalance}
             onChange={handleChange}
-            className="w-full border-gray-300 focus:border-[#e67e40] focus:ring-[#e67e40]"
+            className="w-full border-gray-300 focus:border-[#e7803e] focus:ring-[#e7803e]"
           />
           
           <Button 
             type="submit" 
             disabled={loading}
-            className="bg-[#e67e40] hover:bg-[#d16d30] text-white font-medium px-6 py-2 mt-6 disabled:opacity-50 transition-colors"
+            className="bg-[#e7803e] hover:bg-[#d16d30] text-white font-medium px-6 py-2 mt-6 disabled:opacity-50 transition-colors"
           >
             {loading ? 'Calculating...' : 'Submit'}
           </Button>

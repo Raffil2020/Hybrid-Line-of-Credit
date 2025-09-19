@@ -2,21 +2,19 @@ import React from 'react';
 
 const Header = () => {
   return (
-    <div className="bg-[#1a4a5c] text-white py-4 px-6">
+    <div className="bg-[#00334f] text-white py-4 px-6">
       <div className="container mx-auto">
         <div className="flex items-center">
-          {/* BriteCap Logo */}
+          {/* Actual Britecap Logo */}
           <div className="flex items-center space-x-3">
-            {/* Compass/Star Icon */}
-            <div className="relative w-8 h-8">
-              <svg viewBox="0 0 32 32" className="w-8 h-8 fill-orange-400">
-                <path d="M16 0l3.2 12.8L32 16l-12.8 3.2L16 32l-3.2-12.8L0 16l12.8-3.2L16 0z"/>
-                <circle cx="16" cy="16" r="4" className="fill-[#1a4a5c]"/>
-              </svg>
-            </div>
-            <div>
-              <span className="text-xl font-bold tracking-wide">BRITECAP</span>
-            </div>
+            <img 
+              src="https://customer-assets.emergentagent.com/job_instant-lender/artifacts/2yjtv0zn_19.09.2025_09.09.15_REC.png" 
+              alt="Britecap Logo" 
+              className="h-8 w-auto object-contain"
+              style={{
+                filter: 'brightness(0) saturate(100%) invert(27%) sepia(95%) saturate(1352%) hue-rotate(184deg) brightness(91%) contrast(101%)'
+              }}
+            />
           </div>
         </div>
       </div>
