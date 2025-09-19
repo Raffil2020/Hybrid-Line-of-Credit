@@ -10,10 +10,7 @@ const Header = () => {
             <img 
               src="https://customer-assets.emergentagent.com/job_instant-lender/artifacts/2yjtv0zn_19.09.2025_09.09.15_REC.png" 
               alt="Britecap Logo" 
-              className="h-8 w-auto object-contain"
-              style={{
-                filter: 'brightness(0) saturate(100%) invert(27%) sepia(95%) saturate(1352%) hue-rotate(184deg) brightness(91%) contrast(101%)'
-              }}
+              className="h-10 w-auto object-contain"
             />
           </div>
         </div>
