@@ -188,3 +188,163 @@ Pexels clips used (free Pexels license). id | used in
 26360289 33082467 39702729 11457106 35880342 8814131 40964816 | narrated/nebraska-cpss-path
 35167197 35707026 31176718 34793445 11140626 5129238 5828494 18338916 | narrated/connecticut-cpsrp-path
 38410502 9807887 7247817 5842488 7608632 9807882 | narrated/gambling-addiction-coaching-niche
+
+## Affiliate review videos (Pexels B-roll)
+intervention-professional | 8725784 | Kampus Production | https://www.pexels.com/video/a-realtor-discussing-documents-with-a-family-8725784/
+intervention-professional | 7683267 | Mikhail Nilov | https://www.pexels.com/video/working-with-boss-7683267/
+intervention-professional | 6177731 | Cup of  Couple | https://www.pexels.com/video/faceless-person-taking-notes-in-front-of-computer-6177731/
+intervention-professional | 7688135 | Kindel Media | https://www.pexels.com/video/a-person-using-a-calculator-7688135/
+intervention-professional | 8061751 | Pavel Danilyuk | https://www.pexels.com/video/man-posing-while-looking-at-the-camera-8061751/
+intervention-professional | 7967113 | Darlene Alderson | https://www.pexels.com/video/a-man-in-deep-thoughts-7967113/
+intervention-professional | 7593326 | Pavel Danilyuk | https://www.pexels.com/video/a-woman-working-while-using-calculator-7593326/
+intervention-professional | 8051644 | Annushka  Ahuja | https://www.pexels.com/video/woman-having-a-video-call-to-a-man-8051644/
+sober-companion-certification-ncsc-review | 7263309 | MART  PRODUCTION | https://www.pexels.com/video/men-talking-outdoors-7263309/
+sober-companion-certification-ncsc-review | 31256082 | Maurice Supple | https://www.pexels.com/video/manchester-airport-sunrise-exterior-view-31256082/
+sober-companion-certification-ncsc-review | 13229471 | Image Hunter | https://www.pexels.com/video/driving-car-on-mountain-road-13229471/
+sober-companion-certification-ncsc-review | 41340156 | Misbaa eri | https://www.pexels.com/video/elegant-hotel-room-with-ocean-view-41340156/
+sober-companion-certification-ncsc-review | 6781916 | Artem Podrez | https://www.pexels.com/video/person-using-a-calculator-6781916/
+sober-companion-certification-ncsc-review | 18504176 | Denjel Labooum | https://www.pexels.com/video/a-man-in-a-blue-shirt-is-looking-at-something-18504176/
+sober-companion-certification-ncsc-review | 13326115 | Mizuno K | https://www.pexels.com/video/two-men-talking-and-smiling-at-each-other-13326115/
+sober-companion-certification-ncsc-review | 31040837 | Victor  Gruen 🇧🇷 | https://www.pexels.com/video/airplane-taxiing-at-busy-airport-terminal-31040837/
+family-recovery-coach-certification | 8502729 | Ivan S | https://www.pexels.com/video/a-mother-and-child-bonding-at-home-8502729/
+family-recovery-coach-certification | 8122789 | Mikhail Nilov | https://www.pexels.com/video/family-having-breakfast-together-at-home-8122789/
+family-recovery-coach-certification | 6202094 | Tim Douglas | https://www.pexels.com/video/man-writing-important-notes-6202094/
+family-recovery-coach-certification | 7247861 | Leeloo The First | https://www.pexels.com/video/calculating-and-taking-notes-7247861/
+family-recovery-coach-certification | 8084401 | Anastasia  Shuraeva | https://www.pexels.com/video/mother-and-daughter-hugging-together-8084401/
+family-recovery-coach-certification | 12751583 | Mizuno K | https://www.pexels.com/video/family-watching-tv-together-12751583/
+family-recovery-coach-certification | 8848815 | cottonbro studio | https://www.pexels.com/video/family-talking-together-8848815/
+family-recovery-coach-certification | 7252717 | Ivan S | https://www.pexels.com/video/sticky-notes-on-a-notebook-7252717/
+trauma-coach-certification-nctc-review | 5904775 | Katerina Holmes | https://www.pexels.com/video/schoolgirl-using-laptop-attending-virtual-class-5904775/
+trauma-coach-certification-nctc-review | 5886761 | Mary Taylor | https://www.pexels.com/video/young-schoolgirls-doing-homework-outdoors-5886761/
+trauma-coach-certification-nctc-review | 6794403 | Hanna Pad | https://www.pexels.com/video/a-man-sitting-at-a-table-with-a-calculator-6794403/
+trauma-coach-certification-nctc-review | 5904770 | Katerina Holmes | https://www.pexels.com/video/girl-in-a-online-class-5904770/
+trauma-coach-certification-nctc-review | 34828872 | Jakub Zerdzicki | https://www.pexels.com/video/counting-cash-and-using-calculator-for-financial-budgeting-34828872/
+mental-health-coach | 7681476 | Mikhail Nilov | https://www.pexels.com/video/a-woman-holding-a-laptop-7681476/
+mental-health-coach | 6324573 | Vanessa Garcia | https://www.pexels.com/video/math-teacher-recording-a-class-6324573/
+mental-health-coach | 7593327 | Pavel Danilyuk | https://www.pexels.com/video/woman-using-a-calculator-7593327/
+mental-health-coach | 7277918 | MART  PRODUCTION | https://www.pexels.com/video/an-anxious-woman-biting-her-fingers-7277918/
+mental-health-coach | 5904571 | Katerina Holmes | https://www.pexels.com/video/student-having-an-online-class-5904571/
+international-master-addiction-coach | 5974501 | KATRIN  BOLOVTSOVA | https://www.pexels.com/video/a-guy-video-calling-someone-by-the-window-5974501/
+international-master-addiction-coach | 6931246 | Mikhail Nilov | https://www.pexels.com/video/a-person-writing-while-using-laptop-6931246/
+international-master-addiction-coach | 6266437 | Tima Miroshnichenko | https://www.pexels.com/video/a-person-using-a-calculator-and-typing-6266437/
+international-master-addiction-coach | 8731516 | Mikhail Nilov | https://www.pexels.com/video/a-man-signing-documents-while-sitting-at-a-table-8731516/
+international-master-addiction-coach | 4098430 | cottonbro studio | https://www.pexels.com/video/a-woman-with-short-hair-sitting-at-a-desk-4098430/
+international-master-addiction-coach | 7033737 | George Milton | https://www.pexels.com/video/woman-in-eyeglasses-holding-a-stack-of-books-7033737/
+international-master-addiction-coach | 7706982 | MART  PRODUCTION | https://www.pexels.com/video/people-working-in-a-call-center-7706982/
+narcissistic-abuse-recovery-coach-certification | 39044672 | Ebahir | https://www.pexels.com/video/elderly-man-walking-down-rural-pathway-39044672/
+narcissistic-abuse-recovery-coach-certification | 27599861 | Orhan Pergel | https://www.pexels.com/video/a-woman-sitting-on-the-ground-writing-in-a-notebook-27599861/
+narcissistic-abuse-recovery-coach-certification | 30166087 | Content Factory | https://www.pexels.com/video/person-in-protective-gear-exiting-industrial-facility-30166087/
+narcissistic-abuse-recovery-coach-certification | 8706216 | Katya Wolf | https://www.pexels.com/video/a-woman-writing-in-a-notebook-8706216/
+narcissistic-abuse-recovery-coach-certification | 9187815 | Darina Belonogova | https://www.pexels.com/video/woman-walking-and-smiling-9187815/
+grief-coach-certification | 6670423 | RDNE Stock project | https://www.pexels.com/video/a-woman-crying-by-the-window-6670423/
+grief-coach-certification | 34807184 | Sonila Emini | https://www.pexels.com/video/warm-and-cozy-candle-flame-in-the-dark-34807184/
+grief-coach-certification | 5713510 | Tima Miroshnichenko | https://www.pexels.com/video/people-huging-in-a-support-group-5713510/
+grief-coach-certification | 10496266 | cottonbro studio | https://www.pexels.com/video/woman-placing-flower-next-to-deceased-woman-picture-10496266/
+grief-coach-certification | 40429172 | Alvin David | https://www.pexels.com/video/peaceful-candlelit-ambiance-with-flickering-flames-40429172/
+grief-coach-certification | 5713283 | Tima Miroshnichenko | https://www.pexels.com/video/group-of-people-at-a-psychiatric-session-holding-hands-5713283/
+harm-reduction-coach-certification-review | 9484800 | Timur Weber | https://www.pexels.com/video/a-man-sitting-on-the-steps-with-a-sign-9484800/
+harm-reduction-coach-certification-review | 6942242 | Nataliya Vaitkevich | https://www.pexels.com/video/standing-black-machine-6942242/
+harm-reduction-coach-certification-review | 8322203 | Tima Miroshnichenko | https://www.pexels.com/video/watch-repair-tools-on-the-table-8322203/
+gambling-addiction-coach-certification | 7608708 | Pavel Danilyuk | https://www.pexels.com/video/casino-7608708/
+gambling-addiction-coach-certification | 7924459 | Nicola Barts | https://www.pexels.com/video/a-stressed-man-reading-a-past-due-bill-7924459/
+gambling-addiction-coach-certification | 5501221 | Anastasia  Shuraeva | https://www.pexels.com/video/a-man-slicing-the-pie-while-talking-to-his-woman-5501221/
+gambling-addiction-coach-certification | 8731297 | Mikhail Nilov | https://www.pexels.com/video/a-businessman-working-and-in-deep-thought-8731297/
+gambling-addiction-coach-certification | 8551164 | Liliana Drew | https://www.pexels.com/video/a-person-using-a-mobile-phone-8551164/
+gambling-addiction-coach-certification | 7918627 | Nicola Barts | https://www.pexels.com/video/a-stressed-man-reading-a-past-due-bill-7918627/
+gambling-addiction-coach-certification | 7579697 | Pavel Danilyuk | https://www.pexels.com/video/mother-caring-her-daughter-7579697/
+gambling-addiction-coach-certification | 7967153 | Darlene Alderson | https://www.pexels.com/video/man-looking-at-camera-7967153/
+certified-recovery-support-specialist | 7710488 | kaboompics | https://www.pexels.com/video/close-up-view-of-a-person-writing-on-paper-7710488/
+certified-recovery-support-specialist | 7981917 | Kindel Media | https://www.pexels.com/video/close-up-video-of-people-holding-hands-7981917/
+certified-recovery-support-specialist | 7065805 | Laura Tancredi | https://www.pexels.com/video/swaying-american-flags-7065805/
+certified-recovery-support-specialist | 9870445 | Ron Lach | https://www.pexels.com/video/a-person-holding-a-document-9870445/
+certified-recovery-support-specialist | 7735908 | Mikhail Nilov | https://www.pexels.com/video/person-signing-a-contract-7735908/
+certified-recovery-support-specialist | 28733491 | Nuray | https://www.pexels.com/video/downtown-dallas-scenic-skyline-with-traffic-28733491/
+recovery-coach-supervisor-certification | 8123969 | RDNE Stock project | https://www.pexels.com/video/business-people-brainstorming-on-a-meeting-8123969/
+recovery-coach-supervisor-certification | 8134381 | kaboompics | https://www.pexels.com/video/a-man-giving-colleague-a-paperwork-8134381/
+recovery-coach-supervisor-certification | 8719390 | Ron Lach | https://www.pexels.com/video/a-man-sleeping-on-the-job-8719390/
+recovery-coach-supervisor-certification | 6565536 | Mikhail Nilov | https://www.pexels.com/video/a-woman-confidently-looking-at-the-camera-6565536/
+recovery-coach-supervisor-certification | 8124286 | RDNE Stock project | https://www.pexels.com/video/woman-presenting-at-a-meeting-8124286/
+recovery-coach-supervisor-certification | 7591984 | Pavel Danilyuk | https://www.pexels.com/video/girl-working-at-the-office-7591984/
+recovery-coach-supervisor-certification | 6100898 | KATRIN  BOLOVTSOVA | https://www.pexels.com/video/a-woman-crossing-her-arms-6100898/
+certified-recovery-residence-administrator | 34649039 | just a hobby | https://www.pexels.com/video/aerial-view-of-residential-neighborhood-34649039/
+certified-recovery-residence-administrator | 7647333 | Anastasia  Shuraeva | https://www.pexels.com/video/a-man-wearing-a-suit-7647333/
+certified-recovery-residence-administrator | 6626476 | cottonbro studio | https://www.pexels.com/video/man-sitting-and-waiting-6626476/
+certified-recovery-residence-administrator | 39889789 | Altaf Shah | https://www.pexels.com/video/classic-british-semi-detached-houses-39889789/
+certified-recovery-residence-administrator | 8471074 | Thirdman | https://www.pexels.com/video/couple-meeting-a-real-estate-agent-8471074/
+certified-recovery-residence-administrator | 7647330 | Anastasia  Shuraeva | https://www.pexels.com/video/person-showing-a-key-7647330/
+adolescent-addiction-coach-certification | 8502591 | Ivan S | https://www.pexels.com/video/mother-and-son-sitting-on-bed-while-having-conversation-8502591/
+adolescent-addiction-coach-certification | 8935555 | Thirdman | https://www.pexels.com/video/students-running-in-the-hallway-8935555/
+adolescent-addiction-coach-certification | 7952175 | Felicity Tai | https://www.pexels.com/video/a-man-holding-a-notebook-7952175/
+adolescent-addiction-coach-certification | 6381267 | Liza Summer | https://www.pexels.com/video/one-woman-holding-another-s-arm-6381267/
+adolescent-addiction-coach-certification | 7605276 | RDNE Stock project | https://www.pexels.com/video/a-boy-explaining-his-painting-7605276/
+adolescent-addiction-coach-certification | 8419586 | RDNE Stock project | https://www.pexels.com/video/women-staring-at-their-classmates-while-making-faces-8419586/
+adolescent-addiction-coach-certification | 7657363 | Cup of  Couple | https://www.pexels.com/video/footage-of-notebook-and-pens-7657363/
+adolescent-addiction-coach-certification | 18504012 | Denjel Labooum | https://www.pexels.com/video/a-man-in-a-blue-shirt-is-looking-at-something-18504012/
+first-responder-addiction-coach-certification | 36319473 | JDinulos Media | https://www.pexels.com/video/urban-fire-truck-parade-with-diverse-crew-36319473/
+first-responder-addiction-coach-certification | 6520236 | RDNE Stock project | https://www.pexels.com/video/paramedic-talking-to-a-man-on-a-stretcher-6520236/
+first-responder-addiction-coach-certification | 7713932 | Kindel Media | https://www.pexels.com/video/a-police-officer-looking-around-in-parking-lot-7713932/
+first-responder-addiction-coach-certification | 12685123 | Mike Shinzo | https://www.pexels.com/video/boy-playing-in-a-fire-engine-12685123/
+first-responder-addiction-coach-certification | 5930449 | Anna Shvets | https://www.pexels.com/video/a-person-getting-a-water-hose-from-a-fire-truck-5930449/
+first-responder-addiction-coach-certification | 6520246 | RDNE Stock project | https://www.pexels.com/video/paramedic-closing-ambulance-door-6520246/
+first-responder-addiction-coach-certification | 9838520 | Mike Hongkong | https://www.pexels.com/video/fire-engine-driving-in-city-during-rain-9838520/
+digital-addiction-coach-certification | 6265088 | Anna Shvets | https://www.pexels.com/video/a-girl-playing-virtual-reality-game-6265088/
+digital-addiction-coach-certification | 6598885 | Hanna Pad | https://www.pexels.com/video/a-woman-texting-while-sitting-on-the-bed-6598885/
+digital-addiction-coach-certification | 7716312 | kaboompics | https://www.pexels.com/video/children-talking-to-each-other-7716312/
+digital-addiction-coach-certification | 7849223 | Ron Lach | https://www.pexels.com/video/a-happy-boy-gaming-with-team-7849223/
+digital-addiction-coach-certification | 17512949 | Nathan J Hilton | https://www.pexels.com/video/girl-using-her-phone-device-inside-of-a-hipster-coffee-shop-17512949/
+digital-addiction-coach-certification | 5184438 | Pavel Danilyuk | https://www.pexels.com/video/mother-helping-her-son-with-homework-5184438/
+food-addiction-coach-certification | 7509024 | MART  PRODUCTION | https://www.pexels.com/video/woman-making-milk-7509024/
+food-addiction-coach-certification | 10339459 | Ron Lach | https://www.pexels.com/video/close-up-on-person-opening-binder-and-making-notes-10339459/
+food-addiction-coach-certification | 8775219 | Julia M Cameron | https://www.pexels.com/video/woman-putting-food-on-table-8775219/
+food-addiction-coach-certification | 7579333 | cottonbro studio | https://www.pexels.com/video/video-of-doctor-talking-to-the-patient-7579333/
+food-addiction-coach-certification | 4873107 | Tima Miroshnichenko | https://www.pexels.com/video/close-up-view-of-a-person-writing-on-his-notebook-4873107/
+food-addiction-coach-certification | 19107091 | The Castlebar | https://www.pexels.com/video/salmon-19107091/
+food-addiction-coach-certification | 5998395 | Pavel Danilyuk | https://www.pexels.com/video/a-lady-doctor-writing-a-prescription-drugs-5998395/
+sex-addiction-coach-certification | 4774968 | Pavel Danilyuk | https://www.pexels.com/video/close-up-video-of-man-4774968/
+sex-addiction-coach-certification | 5697829 | Alex Green | https://www.pexels.com/video/upset-couple-sitting-apart-after-a-fight-5697829/
+sex-addiction-coach-certification | 6381261 | Liza Summer | https://www.pexels.com/video/thoughtful-young-woman-6381261/
+sex-addiction-coach-certification | 19996463 | Allan Carvalho | https://www.pexels.com/video/the-cover-of-the-book-the-man-in-the-window-19996463/
+sex-addiction-coach-certification | 6574026 | Andres  Ayrton | https://www.pexels.com/video/couple-talking-on-the-couch-6574026/
+sex-addiction-coach-certification | 39425786 | Sergei Starostin | https://www.pexels.com/video/woman-in-contemplation-by-soft-light-39425786/
+prison-re-entry-coach-certification | 7253201 | MART  PRODUCTION | https://www.pexels.com/video/man-entering-into-the-metro-7253201/
+prison-re-entry-coach-certification | 27366958 | Naisal MM | https://www.pexels.com/video/bus-station-27366958/
+prison-re-entry-coach-certification | 7424469 | Gustavo Fring | https://www.pexels.com/video/handing-over-keys-to-new-owner-7424469/
+prison-re-entry-coach-certification | 35063003 | Max Medyk | https://www.pexels.com/video/business-discussion-overlooking-the-city-skyline-35063003/
+prison-re-entry-coach-certification | 35040540 | Sururi Ballıdağ Director | https://www.pexels.com/video/historic-archway-in-middle-eastern-city-35040540/
+prison-re-entry-coach-certification | 12767756 | Braeson Holland | https://www.pexels.com/video/buses-on-bus-station-12767756/
+prison-re-entry-coach-certification | 7646762 | Alena Darmel | https://www.pexels.com/video/a-couple-receiving-their-house-keys-7646762/
+prison-re-entry-coach-certification | 13326113 | Mizuno K | https://www.pexels.com/video/two-young-men-talking-and-laughing-13326113/
+autism-spectrum-disorder-coach-certification | 12761062 | Mizuno K | https://www.pexels.com/video/a-mother-and-her-little-boy-reading-a-book-together-12761062/
+autism-spectrum-disorder-coach-certification | 4098438 | cottonbro studio | https://www.pexels.com/video/a-woman-sitting-on-a-couch-in-a-room-with-a-mirror-4098438/
+autism-spectrum-disorder-coach-certification | 8061194 | Pavel Danilyuk | https://www.pexels.com/video/a-young-girl-meeting-her-foster-parents-8061194/
+autism-spectrum-disorder-coach-certification | 41621493 | Hao Le | https://www.pexels.com/video/family-stroll-along-a-quiet-suburban-street-41621493/
+autism-spectrum-disorder-coach-certification | 7394153 | Max Vakhtbovych | https://www.pexels.com/video/mother-reading-a-book-for-his-daughter-7394153/
+autism-spectrum-disorder-coach-certification | 8061185 | Pavel Danilyuk | https://www.pexels.com/video/a-couple-meeting-their-adopted-child-8061185/
+autism-spectrum-disorder-coach-certification | 39322844 | ARod | https://www.pexels.com/video/family-walk-on-scenic-pathway-at-sunset-39322844/
+neurohealth-coach-certification | 41202986 | Nicola Narracci | https://www.pexels.com/video/glowing-abstract-brain-animation-41202986/
+neurohealth-coach-certification | 7593906 | Miriam Alonso | https://www.pexels.com/video/woman-sleeping-on-bed-7593906/
+neurohealth-coach-certification | 27223235 | Matthias Groeneveld | https://www.pexels.com/video/a-person-walking-down-a-path-in-the-sun-27223235/
+neurohealth-coach-certification | 39425787 | Sergei Starostin | https://www.pexels.com/video/contemplative-woman-wearing-glasses-at-night-39425787/
+neurohealth-coach-certification | 35010179 | Nicola Narracci | https://www.pexels.com/video/futuristic-neural-network-visualization-35010179/
+neurohealth-coach-certification | 6603298 | Hanna Pad | https://www.pexels.com/video/video-of-a-woman-sleeping-6603298/
+neurohealth-coach-certification | 6272895 | Uriel Mont | https://www.pexels.com/video/a-woman-walking-in-the-park-while-drinking-and-carrying-a-potted-plant-and-a-bag-6272895/
+life-coach | 33194181 | Jakub Zerdzicki | https://www.pexels.com/video/efficient-desk-organization-with-checklist-33194181/
+life-coach | 6324856 | Vanessa Garcia | https://www.pexels.com/video/person-sitting-by-a-desk-in-front-of-whiteboard-6324856/
+life-coach | 3832200 | cottonbro studio | https://www.pexels.com/video/healthy-notebook-pen-slow-motion-3832200/
+life-coach | 10375465 | RDNE Stock project | https://www.pexels.com/video/woman-writing-on-a-whiteboard-10375465/
+advanced-clinical-intervention-professional-ncacip-review | 7646295 | Alena Darmel | https://www.pexels.com/video/a-realtor-selling-a-house-to-a-family-7646295/
+advanced-clinical-intervention-professional-ncacip-review | 6782251 | Artem Podrez | https://www.pexels.com/video/person-putting-paper-on-table-6782251/
+advanced-clinical-intervention-professional-ncacip-review | 7316033 | Angela Roma | https://www.pexels.com/video/pieces-of-papers-on-a-wooden-frame-7316033/
+harm-reduction-coach-certification-review | 5438650 | Tima Miroshnichenko | https://www.pexels.com/video/a-corporate-employee-at-a-business-meeting-5438650/
+harm-reduction-coach-certification-review | 6998327 | Pavel Danilyuk | https://www.pexels.com/video/women-having-conversation-at-the-hospital-6998327/
+harm-reduction-coach-certification-review | 6646650 | RDNE Stock project | https://www.pexels.com/video/people-smiling-at-the-camera-6646650/
+life-coach | 12893488 | Mizuno K | https://www.pexels.com/video/woman-talking-and-coffee-on-table-12893488/
+advanced-clinical-intervention-professional-ncacip-review | 6219905 | Monstera Production | https://www.pexels.com/video/young-woman-in-a-meeting-6219905/
+advanced-clinical-intervention-professional-ncacip-review | 19327087 | Lucas Andrade | https://www.pexels.com/video/a-man-with-headphones-on-his-head-and-a-camera-19327087/
+recovery-coach-certification-i-ii-ncrc | 7610994 | Leeloo The First | https://www.pexels.com/video/a-person-editing-a-photo-in-a-laptop-7610994/
+recovery-coach-certification-i-ii-ncrc | 7525380 | Antoni Shkraba | https://www.pexels.com/video/a-man-undergoing-psychological-therapy-7525380/
+recovery-coach-certification-i-ii-ncrc | 8051637 | Annushka  Ahuja | https://www.pexels.com/video/person-having-online-class-8051637/
+recovery-coach-certification-i-ii-ncrc | 8472441 | MART  PRODUCTION | https://www.pexels.com/video/woman-wearing-eyeglasses-reading-a-book-8472441/
+recovery-coach-certification-i-ii-ncrc | 7223694 | MART  PRODUCTION | https://www.pexels.com/video/woman-standing-beside-a-glass-panel-7223694/
+recovery-coach-certification-i-ii-ncrc | 7065901 | Laura Tancredi | https://www.pexels.com/video/low-angle-shot-of-a-building-7065901/
+recovery-coach-certification-i-ii-ncrc | 8555751 | Timur Weber | https://www.pexels.com/video/woman-lying-on-sofa-while-talking-to-a-person-8555751/
